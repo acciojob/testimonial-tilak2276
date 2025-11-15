@@ -1,1 +1,33 @@
 /*  your css code here. If applicable */
+/* Main container */
+.testimonials-container {
+    background-color: #f5f5f5;
+    padding: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.testimonials-container h1 {
+    margin-bottom: 35px;
+    font-size: 36px;
+}
+
+/* Individual testimonial box */
+.testimonial {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+/* Testimonial text */
+.text {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Author styling */
+.author {
+    text-align: right;
+    font-style: italic;
+    font-size: 17px;
+}
